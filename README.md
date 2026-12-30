@@ -9,6 +9,6 @@ In this project ,I take a DNA sequence and find :
 - Melting temperature of the DNA
 
 GC and AT count tells us how much of each base is present in the sequence.
-Melting temperature tells us at what temperature the DNSA will open.
+Melting temperature tells us at what temperature the DNA will open.
 
 - made by Minu Singh
