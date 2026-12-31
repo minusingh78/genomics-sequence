@@ -17,4 +17,3 @@ Melting temperature tells us at what temperature the DNA will open.
 - Stops translation when a stop codon is reached
 
 
-- made by Minu Singh
