@@ -16,4 +16,5 @@ Melting temperature tells us at what temperature the DNA will open.
 - Translates each codon into its amino acid using a codon table
 - Stops translation when a stop codon is reached
 
+
 - made by Minu Singh
