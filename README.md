@@ -16,7 +16,7 @@ Melting temperature tells us at what temperature the DNA will open.
 - Translates each codon into its amino acid using a codon table
 - Stops translation when a stop codon is reached
 
-##Mutation detector
+## Mutation Detector
 - Compares two DNA sequences of equal length
 - finds the position of each mutation and shows the base change
 - counts total mutations and calculates sequence similarity
